@@ -1,0 +1,85 @@
+.blog-detail {
+    .admin-block {
+        display: flex;
+        align-items: center;
+        gap: $gap-8;
+    }
+
+    .tag-line {
+        justify-content: space-between;
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        row-gap: 12px;
+
+        .tag-block {
+            display: flex;
+            align-items: center;
+            gap: $gap-16;
+
+            .tag-link {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                padding: $gap-8;
+                border-radius: 4px;
+                background-color: transparent;
+                border: 1px solid $black;
+            }
+
+            .detail-links {
+                background-color: transparent;
+                border: 1px solid $black;
+                width: clamp(24px, 1.667vw, 64px);
+                height: clamp(24px, 1.667vw, 64px);
+                transition: $transition;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                border-radius: 4px;
+
+                &:hover {
+                    transition: $transition;
+                    background-color: $accent-1;
+                    border: 1px solid $accent-1;
+
+                    svg {
+                        path {
+                            fill: $white;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .qoute-block {
+        padding: clamp(18px, 1.25vw, 48px);
+        border-radius: $br-24;
+        border-left: 2px solid $accent-1;
+        background-color: $white;
+    }
+
+    .form-group {
+
+        .form-control {
+            background-color: transparent;
+            border: 1px solid $light-black;
+            padding: clamp(12px, 0.833vw, 32px);
+
+            &::placeholder {
+                color: $black !important;
+            }
+        }
+
+        .input-block {
+
+            svg,
+            i {
+                position: absolute;
+                top: 18px;
+                right: 16px !important;
+            }
+        }
+    }
+}

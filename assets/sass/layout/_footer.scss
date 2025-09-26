@@ -1,0 +1,114 @@
+footer {
+    .news-letter-block {
+        padding: clamp(18px, 1.25vw, 48px);
+        border-radius: $br-32;
+        background-color: $white;
+        position: relative;
+        overflow: hidden;
+
+        .circle-vector-1 {
+            position: absolute;
+            top: -86%;
+            right: -15%;
+            width: 355px;
+            height: 355px;
+            border-radius: 50%;
+            opacity: 0.3;
+            background: #FEE079;
+            animation: pulse 2s infinite ease-in-out;
+
+            @include media-query(420px) {
+                top: -112%;
+                right: -70%;
+            }
+        }
+
+    }
+
+    .footer-wrapper {
+        padding: clamp(18px, 1.25vw, 48px);
+        background-color: $white;
+        border-radius: $br-32;
+        position: relative;
+        overflow: hidden;
+
+        .circle_vector-2 {
+            position: absolute;
+            bottom: -100%;
+            right: -8%;
+            width: 355px;
+            height: 355px;
+            border-radius: 50%;
+            opacity: 0.3;
+            background: #8FFF58;
+            animation: pulse 2s infinite ease-in-out;
+
+            @include media-query(420px) {
+                bottom: -58%;
+                right: -73%;
+            }
+        }
+
+        .circle_vector-3 {
+            position: absolute;
+            bottom: -75%;
+            right: -15%;
+            width: 355px;
+            height: 355px;
+            border-radius: 50%;
+            opacity: 0.3;
+            background: #6DF5FC;
+            animation: pulse 2s infinite ease-in-out;
+
+            @include media-query(420px) {
+                bottom: -47%;
+                right: -87%;
+            }
+        }
+
+        .footer-text {
+            color: $light-gray;
+            font-weight: 500;
+            margin-bottom: clamp(48px, 5.208vw, 128px);
+        }
+
+        .footer-block-1 {
+            margin-bottom: clamp(48px, 2.708vw, 128px);
+
+            .footer-adresse {
+                display: flex;
+                align-items: center;
+                gap: $gap-24;
+
+                svg {
+                    width: clamp(40px, 2.5vw, 54px);
+                    height: clamp(40px, 2.5vw, 54px);
+                }
+            }
+        }
+
+        .foorer-links {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+
+            li {
+                color: $light-gray;
+            }
+        }
+    }
+
+    @keyframes pulse {
+
+        0%,
+        100% {
+            transform: scale(1);
+            opacity: 0.3;
+        }
+
+        50% {
+            transform: scale(1.09);
+            opacity: 0.6;
+        }
+    }
+}

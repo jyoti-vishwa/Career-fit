@@ -1,0 +1,188 @@
+.latest-stories-sec {
+    .slick-dots {
+        margin-left: clamp(9px, 0.521vw, 20px);
+        position: unset;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: $gap-32;
+
+        li {
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            display: grid;
+            align-items: center;
+            justify-content: center;
+            background: $accent-1;
+            transition: $transition;
+
+            @include media-query(490px) {
+                width: 14px;
+                height: 14px;
+            }
+
+            &.slick-active {
+                width: 44px;
+                height: 16px;
+                border-radius: $br-24;
+                background-color: $accent-1;
+
+            }
+
+            button {
+
+                /* 18px */
+                &:before {
+                    color: transparent;
+                }
+            }
+        }
+    }
+
+    .label-box {
+        padding: 4px clamp(12px, 0.833vw, 32px);
+        border-radius: $br-48;
+        background-color: #FFC3A0;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .story-block-3 {
+        overflow: hidden;
+
+        position: relative;
+        transition: $transition;
+        border-radius: $br-24;
+
+        img {
+            transition: $transition;
+            border-radius: $br-24;
+        }
+
+        .story-text {
+            transition: $transition;
+            position: absolute;
+            bottom: clamp(18px, 1.25vw, 48px);
+            padding: 0 clamp(18px, 1.25vw, 48px);
+
+            .story-label {
+                padding: 6px 8px;
+                border-radius: 4px;
+                background-color: $accent-1;
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+            }
+        }
+
+        &:hover {
+            transition: $transition;
+            border-radius: $br-24;
+
+            img {
+                border-radius: $br-24;
+                transform: scale(1.1);
+            }
+
+        }
+    }
+
+    .story-block-1 {
+        transition: $transition;
+        overflow: hidden;
+        border-radius: $br-24;
+        background-color: $white;
+        padding: 0 !important;
+
+
+        .img-block {
+            overflow: hidden;
+            transition: $transition;
+            width: 100%;
+            border-radius: $br-24;
+            padding: 0;
+
+            img {
+                transition: $transition;
+                width: 100%;
+                border-radius: $br-24;
+            }
+        }
+
+        .story-content {
+            padding: clamp(18px, 1.25vw, 48px) !important;
+            transition: $transition;
+
+            .story-label {
+                padding: 6px 8px;
+                border-radius: 4px;
+                background-color: $accent-1;
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+            }
+
+            .read-more {
+                transition: 0.2s ease-in-out;
+                display: flex;
+                align-items: center;
+                gap: $gap-8;
+                text-decoration: none;
+                color: #0C0C0D;
+
+                span {
+                    transition: 0.3s ease-in-out;
+
+                    svg {
+                        transition: 0.3s ease-in-out;
+                    }
+                }
+            }
+
+        }
+
+        &:hover {
+            transition: $transition;
+
+            .read-more {
+                transition: 0.2s ease-in-out;
+
+                span {
+                    transition: 0.2s ease-in-out;
+                    color: $accent-1 !important;
+                }
+
+                svg {
+                    transform: rotate(45deg);
+                    margin-left: 12px;
+                    transition: 0.2s ease-in-out;
+
+                    path {
+                        stroke: $accent-1;
+                    }
+                }
+            }
+
+            h5 {
+                color: $accent-1 !important;
+            }
+
+
+            .img-block {
+                border-radius: $br-24;
+
+                img {
+                    transform: scale(1.1);
+                }
+
+            }
+        }
+    }
+
+    .slick-slide {
+        margin: 0 12px;
+    }
+
+}

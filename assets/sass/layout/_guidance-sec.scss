@@ -1,0 +1,22 @@
+.guidance-sec {
+    .guidance-block-1 {
+        position: relative;
+
+        .helper-icon {
+            position: absolute;
+            top: clamp(18px, 1.25vw, 48px);
+            left: clamp(18px, 1.25vw, 48px);
+
+            svg {
+                width: clamp(48px, 3.75vw, 128px);
+                height: clamp(48px, 3.75vw, 128px);
+            }
+        }
+
+        .helper-content {
+            position: absolute;
+            bottom: clamp(18px, 1.25vw, 48px);
+            padding: 0 clamp(18px, 1.25vw, 48px);
+        }
+    }
+}

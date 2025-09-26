@@ -1,0 +1,134 @@
+/*-------------------------
+  Form Styling
+-------------------------*/
+
+
+textarea.form-control {
+  min-height: 299px;
+  max-height: 300px;
+
+  @media(max-width: 578px) {
+    min-height: 80px;
+    max-height: 80px;
+  }
+}
+
+.form-control {
+  padding: clamp(12px, 0.833vw, 32px);
+  border-radius: $br-12;
+  border: 1px solid $light-gray;
+  font-family: $font-primary;
+  font-size: 15px;
+  /* 15px */
+  font-style: normal;
+  font-weight: 400;
+  line-height: 150%;
+  position: relative;
+  color: $black;
+  box-shadow: none;
+
+  @include media-query(430px) {
+    padding-right: 54px;
+  }
+
+  &.form-control-2 {
+    padding-left: 16px;
+  }
+
+  &:focus {
+    background: transparent;
+    box-shadow: none;
+    outline: 0;
+    border: 1px solid $black;
+    color: $black !important;
+  }
+
+  &:hover {
+    border: 1px solid $black;
+    color: $black !important;
+  }
+
+  &::placeholder {
+    color: $light-gray !important;
+    opacity: 1;
+  }
+
+  svg {
+    position: absolute;
+    top: 14px;
+    right: 18px;
+
+    path {}
+  }
+}
+
+.input-block {
+  position: relative;
+
+  svg,
+  i {
+    position: absolute;
+    z-index: 2;
+    top: 14px;
+    right: 16px;
+  }
+}
+
+input[type="file"] {
+  display: none;
+}
+
+label {
+  &.error {
+    color: #ff0000;
+  }
+}
+
+
+
+.cus-checkBox {
+  input {
+    display: none;
+  }
+
+
+  label {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+
+    &::before {
+      content: '\f0c8';
+      font-family: $font-awesome;
+      color: $black;
+      font-size: clamp(16px, 1.042vw, 20px);
+      font-weight: 300;
+    }
+  }
+
+  input[type="checkbox"]:checked {
+    +label {
+      color: $accent-1;
+
+      &::before {
+        content: '\f14a';
+        color: $accent-1;
+        font-weight: 600;
+      }
+    }
+  }
+}
+
+
+
+
+
+
+input[type="search"]::-webkit-search-decoration,
+input[type="search"]::-webkit-search-cancel-button,
+input[type="search"]::-webkit-search-results-button,
+input[type="search"]::-webkit-search-results-decoration {
+  display: none;
+}

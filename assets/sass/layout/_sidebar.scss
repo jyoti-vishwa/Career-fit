@@ -1,0 +1,156 @@
+.side-bar {
+    background-color: $white;
+    padding: clamp(18px, 1.25vw, 48px);
+    border-radius: $br-24;
+
+    .form-container {
+        position: relative;
+        border-radius: $br-12;
+        border: 1px solid $light-black;
+
+        .search-container {
+            font-size: clamp(16px, 1.042vw, 40px);
+            display: flex;
+            align-items: center;
+            position: relative;
+            gap: $gap-12;
+            background-color: transparent;
+            padding-left: 16px;
+
+            .input-search-icon {
+                pointer-events: none;
+                position: absolute;
+                color: $dark-gray;
+            }
+
+            .search-form {
+                padding: clamp(14px, 0.938vw, 36px) clamp(12px, 0.833vw, 32px);
+                width: 100%;
+                padding-left: 40px;
+                border: none;
+                background-color: transparent;
+                color: $dark-gray;
+                font-family: $font-primary;
+                font-size: clamp(16px, 1.042vw, 40px);
+                font-weight: 400;
+                line-height: 120%;
+
+                &::before,
+                &:focus {
+                    border: none;
+                    outline: none;
+                    background-color: transparent;
+                }
+
+                &::placeholder {
+                    font-weight: 400;
+                    color: $dark-gray;
+                }
+            }
+        }
+    }
+
+    .categories-content {
+        transition: $transition;
+
+        .categorie-block-1 {
+            transition: $transition;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-radius: $br-12;
+
+            .number-block {
+                display: flex;
+                align-items: end;
+                justify-content: center;
+
+                p {
+                    color: $black;
+                }
+            }
+
+            &:hover {
+                transition: $transition;
+                color: $accent-1;
+
+                .hover-content {
+                    color: $accent-1 !important;
+                }
+
+                p {
+                    transition: $transition;
+                    color: $accent-1 !important;
+                }
+
+                .number-block {
+                    transition: $transition;
+                    color: $accent-1;
+
+                    p {
+                        transition: $transition;
+                        color: $accent-1 !important;
+                    }
+                }
+            }
+        }
+    }
+
+    .recent-articles {
+        .articles-1 {
+            display: flex;
+            align-items: center;
+            gap: $gap-16;
+            // justify-content: space-between;
+            padding: $gap-8;
+            border-radius: $br-8;
+
+            .hover-content {
+                &:hover {
+                    color: $accent-1 !important;
+                }
+            }
+        }
+    }
+
+    .tags-content {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: $gap-12;
+
+        .tags-block {
+            padding: $gap-8;
+            border-radius: 4px;
+            background-color: $accent-3;
+            color: $light-gray;
+            transition: $transition;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            &:hover {
+                background-color: $accent-1;
+
+                .text {
+                    color: $white !important;
+                }
+            }
+        }
+
+        .active {
+            background-color: $accent-1;
+
+            .text {
+                color: $white !important;
+            }
+        }
+    }
+
+    input[type="search"]::-webkit-search-decoration,
+    input[type="search"]::-webkit-search-cancel-button,
+    input[type="search"]::-webkit-search-results-button,
+    input[type="search"]::-webkit-search-results-decoration {
+        display: none;
+    }
+}

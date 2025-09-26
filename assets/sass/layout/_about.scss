@@ -1,0 +1,119 @@
+.about-sec {
+
+    .label-box {
+        padding: 4px clamp(12px, 0.833vw, 32px);
+        border-radius: $br-48;
+        background-color: #e2acff;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .about-content-block {
+        display: flex;
+        align-items: center;
+        gap: $gap-8;
+
+        .tick-icon {
+            width: clamp(16px, 1.042vw, 40px);
+            height: clamp(16px, 1.042vw, 40px);
+            background-color: $accent-1;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            i {
+                font-size: clamp(8px, 0.625vw, 24px);
+            }
+        }
+    }
+}
+
+p {
+    @include media-query(1024px) {
+        br {
+            display: none;
+        }
+    }
+}
+
+.about-banner {
+    background: url("../media/about/about-bg.png") no-repeat;
+    background-position: center;
+    background-size: cover;
+
+    .about-img-block {
+        border-radius: clamp(48px, 3.333vw, 128px);
+
+        .about-img-1 {
+            border-top-left-radius: clamp(48px, 3.333vw, 128px);
+
+            @media (max-width: 767px) {
+                border-radius: $br-18;
+            }
+        }
+
+        .about-img-2 {
+            border-bottom-left-radius: clamp(48px, 3.333vw, 128px);
+            @media (max-width: 767px) {
+                border-radius: $br-18;
+            }
+        }
+
+        .about-img-3 {
+            border-top-right-radius: clamp(48px, 3.333vw, 128px);
+            @media (max-width: 767px) {
+                border-radius: $br-18;
+            }
+        }
+
+        .about-img-4 {
+            border-bottom-right-radius: clamp(48px, 3.333vw, 128px);
+            @media (max-width: 767px) {
+                border-radius: $br-18;
+            }
+        }
+    }
+
+    .label-box {
+        padding: 4px clamp(12px, 0.833vw, 32px);
+        border-radius: $br-48;
+        background-color: #6df5fc;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .about-label-block {
+        display: flex;
+        align-items: center;
+        gap: $gap-12;
+        flex-wrap: wrap;
+        row-gap: 12px;
+
+        .about-label-1 {
+            display: inline-flex;
+            align-items: center;
+            gap: $gap-12;
+            padding: clamp(4px, 0.417vw, 16px);
+            border-radius: $br-16;
+            background-color: $white;
+
+            .label-icon {
+                display: flex;
+                width: clamp(28px, 1.875vw, 76px);
+                height: clamp(28px, 1.875vw, 76px);
+                justify-content: center;
+                align-items: center;
+                border-radius: 50%;
+                background-color: $accent-1;
+
+                svg {
+                    width: clamp(14px, 0.938vw, 36px);
+                    height: clamp(14px, 0.938vw, 36px);
+                }
+            }
+        }
+    }
+}

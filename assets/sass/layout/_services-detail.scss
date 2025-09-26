@@ -1,0 +1,61 @@
+.services-detail-sec {
+    position: relative;
+
+    .services-content-wrapper {
+        overflow: hidden;
+        outline: none;
+    }
+
+    .services-tabs {
+        padding-top: 12px;
+        position: sticky;
+        top: 0;
+
+        .nav-link {
+
+            transition: $transition;
+            width: 100%;
+            padding: clamp(12px, 0.833vw, 32px);
+            border-radius: $br-12;
+            border: 1px solid $black;
+            background-color: transparent;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            span {
+                transition: $transition;
+                color: $black;
+            }
+
+            &:hover,
+            &.active {
+                transition: $transition;
+                background-color: $accent-1;
+                border: 1px solid $accent-1;
+
+                span {
+                    color: $white !important;
+
+                    p {
+                        color: $white !important;
+
+                    }
+
+                    svg {
+                        path {
+                            fill: $white;
+                        }
+                    }
+                }
+            }
+        }
+
+        .service-content-block {
+            padding: clamp(48px, 5.052vw, 128px) clamp(18px, 1.25vw, 48px);
+            width: 100%;
+            background-color: $accent-1;
+            border-radius: $br-12;
+        }
+    }
+}

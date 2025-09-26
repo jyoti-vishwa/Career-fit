@@ -1,0 +1,372 @@
+.find-job-sec {
+
+    .hr-line {
+        background-color: $lightest-gray;
+    }
+
+    .job-sidebar {
+        background-color: $white;
+        padding: clamp(18px, 1.25vw, 48px);
+        border-radius: $br-12;
+
+        .subtitle-2 {
+            padding-left: 6.667vw;
+        }
+
+        .progress {
+            background-color: $lightest-gray;
+        }
+
+        .progress-bar {
+            height: 12px;
+            background-color: $lightest-gray;
+            border-radius: 15px;
+            transition: 0.3s linear;
+            transition-property: width, background-color;
+        }
+
+        .progress-striped .progress-bar {
+            border-radius: 15px;
+            background-color: $accent-1;
+            height: 15px;
+            width: 50%;
+            animation: progressAnimationStrike 6s;
+        }
+
+        @keyframes progressAnimationStrike {
+            from {
+                width: 0
+            }
+
+            to {
+                width: 50%;
+                border-radius: 15px;
+
+            }
+        }
+
+    }
+
+    .jop-top-bar {
+        display: flex;
+        padding: clamp(16px, 1.354vw, 42px) clamp(16px, 1.823vw, 42px);
+        align-items: center;
+        gap: $gap-24;
+        border-radius: $br-12;
+        background-color: $white;
+
+        @include media-query(768px) {
+            text-align: center;
+            flex-wrap: wrap;
+            row-gap: 12px !important;
+            width: 100%;
+
+            .searchbar-container {
+                width: 100% !important;
+            }
+        }
+
+        .searchbar-container {
+            width: 50%;
+            display: flex;
+            align-items: center;
+            gap: $gap-8;
+        }
+
+        .searchbar-container input {
+            background-color: transparent;
+            flex: 1;
+            border: none;
+            font-size: clamp(14px, 0.938vw, 36px);
+            font-weight: 400;
+
+            &:focus {
+                border: none;
+                outline: none;
+                background-color: transparent;
+            }
+        }
+
+        .searchbar-container button {
+            color: $light-gray;
+            border: none;
+            background: none;
+            font-weight: 300;
+            font-size: clamp(18px, 1.25vw, 48px);
+            cursor: pointer;
+        }
+
+        .location-icon {
+            i {
+                color: $light-gray;
+                font-weight: 300;
+                font-size: clamp(18px, 1.25vw, 48px);
+            }
+        }
+
+    }
+
+    .job-block-1 {
+        width: 100%;
+        padding: $gap-24;
+        background-color: $white;
+        border-radius: $br-12;
+
+        .time-labels {
+            display: flex;
+            align-items: center;
+            gap: $gap-24;
+
+            .label-1 {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                padding: $gap-8 $gap-16;
+                border-radius: $br-8;
+                background-color: $lightest-gray;
+            }
+        }
+    }
+}
+
+.jop-detail-sec {
+    .job-detail-wrapper {
+        padding: clamp(16px, 1.354vw, 42px) clamp(16px, 1.823vw, 42px);
+        background-color: $white;
+        border-radius: $br-12;
+    }
+
+    .similar-job-1 {
+        border-radius: $br-12;
+        background-color: $white;
+        padding: $gap-20;
+        transition: $transition;
+
+        &:hover {
+            background-color: #C1E6E6;
+        }
+    }
+
+    .similar-job-block-1 {
+        display: flex;
+        align-items: center;
+        gap: $gap-24;
+    }
+
+    .job-name-block {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        @include media-query(767px) {
+            flex-wrap: wrap;
+            row-gap: 12px;
+        }
+
+        .job-logo-img {
+            width: clamp(40px, 2.5vw, 54px);
+            height: clamp(40px, 2.5vw, 54px);
+        }
+
+    }
+}
+
+.job-detail-sidebar {
+    padding: clamp(12px, 0.833vw, 32px) clamp(18px, 1.25vw, 48px);
+    background-color: $white;
+    border-radius: $br-12;
+}
+
+
+.user-candidates-sec {
+    .applications-block-1 {
+        background: #FEE079 !important;
+
+        .applications-num-1 {
+            background: #C5AD5A !important;
+
+        }
+    }
+
+    .applications-block-2 {
+        background: #FFB8D4 !important;
+
+        .applications-num-2 {
+            background: #D12267 !important;
+
+        }
+    }
+
+    .applications-block-2 {
+        background: #ADFF85 !important;
+
+        .applications-num-2 {
+            background: #359505 !important;
+
+        }
+    }
+
+    .applications-block {
+        padding: clamp(12px, 0.833vw, 32px) clamp(18px, 1.25vw, 48px);
+        border-radius: $br-8;
+        background: #B5C4FF;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        .applications-num {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 4px clamp(4px, 0.417vw, 16px);
+            border-radius: 4px;
+            background: #1F3172;
+        }
+    }
+
+    .user-block-1 {
+        padding: clamp(28px, 1.875vw, 76px) clamp(18px, 1.25vw, 48px);
+        border-radius: $br-12;
+        background-color: #FFF;
+    }
+}
+
+
+.modal {
+    .modal-dialog {
+        border: none !important;
+        outline: none;
+        border-radius: 16px;
+        background-color: $white;
+
+        @include media-query(767px) {
+            margin-top: 120px;
+        }
+
+        .modal-header {
+            border: none !important;
+            border-radius: 0;
+        }
+
+        .modal-content {
+            border: none !important;
+        }
+    }
+
+    .progress {
+        height: 12px;
+        background-color: $lightest-gray;
+
+        .progress-bar {
+            height: 12px;
+            background-color: $accent-1;
+
+        }
+    }
+
+}
+
+
+.find-talent-sec {
+    .talent-sidebar {
+        padding: $gap-24;
+        border-radius: $br-12;
+        background-color: $white;
+
+        .searchbar-container {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            gap: $gap-8;
+        }
+
+        .searchbar-container input {
+            background-color: transparent;
+            flex: 1;
+            border: none;
+            font-size: clamp(14px, 0.938vw, 36px);
+            font-weight: 400;
+
+            &:focus {
+                border: none;
+                outline: none;
+                background-color: transparent;
+            }
+        }
+
+        .searchbar-container button {
+            color: $light-gray;
+            border: none;
+            background: none;
+            font-weight: 300;
+            font-size: clamp(18px, 1.25vw, 48px);
+            cursor: pointer;
+        }
+
+        .skills-block {
+            display: flex;
+            align-items: center;
+            gap: $gap-16;
+            flex-wrap: wrap;
+            row-gap: 16px;
+
+            .skill-tag {
+                padding: clamp(8px, 0.625vw, 24px) clamp(12px, 0.833vw, 32px);
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                border-radius: $br-32;
+                background-color: transparent;
+                border: 1px solid $black;
+                font-size: clamp(12px, 0.833vw, 32px);
+                font-weight: 500;
+                line-height: 150%;
+                color: $black;
+
+                &:hover {
+                    background-color: $accent-1;
+                    border: 1px solid $accent-1;
+                    color: $white;
+                }
+            }
+        }
+    }
+
+    .job-user-block {
+        padding: clamp(24px, 1.875vw, 64px) clamp(18px, 1.25vw, 48px);
+        background-color: $white;
+        border-radius: $br-12;
+        display: flex;
+        flex-direction: column;
+        gap: $gap-24;
+    }
+}
+
+.modal-1 {
+    .modal {
+        --bs-modal-width: 1144px !important;
+    }
+
+    .modal-dialog {
+        background-color: $white;
+        border-radius: $br-12;
+    }
+
+    /* Center the modal */
+    .modal-dialog {
+        --bs-modal-width: 1144px !important;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .modal-content {
+        --bs-modal-width: 1144px !important;
+        margin: 0 auto;
+    }
+
+    .modal-header {
+        border-bottom: none;
+    }
+}

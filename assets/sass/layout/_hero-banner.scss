@@ -1,0 +1,305 @@
+.hero-banner {
+  background: url("../media/backgrounds/hero-bg.png") no-repeat;
+  background-size: cover;
+  padding-top: clamp(48px, 3.333vw, 128px);
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+
+  @include media-query(1600px) {
+    height: auto;
+  }
+
+  h1 {
+    @include media-query(620px) {
+      br {
+        display: none;
+      }
+    }
+  }
+
+  .hash-tags-wrapper {
+    position: relative;
+    text-align: center;
+    list-style: none;
+    margin: auto;
+    padding: 0;
+    width: clamp(746px, 57.396vw, 1232px);
+    height: clamp(142px, 12.812vw, 332px);
+    flex-shrink: 0;
+
+    .hash-tags {
+      display: inline-flex !important;
+      align-items: center;
+      justify-content: center;
+      padding: clamp(5px, 0.521vw, 20px) clamp(12px, 0.833vw, 32px);
+      border-radius: $br-48;
+    }
+
+    .hash-tags-1 {
+      position: absolute;
+      left: 187px;
+      top: 40px;
+      background: #8aa2fc;
+      transform: rotate(4deg);
+      -webkit-animation-name: float-bob-y-1;
+      animation-name: float-bob-y-1;
+      -webkit-animation-duration: 6s;
+      animation-duration: 6s;
+      -webkit-animation-iteration-count: infinite;
+      animation-iteration-count: infinite;
+      -webkit-animation-timing-function: linear;
+      animation-timing-function: linear;
+
+      @include media-query(440px) {
+        left: 167px;
+        top: -40px;
+      }
+    }
+
+    .hash-tags-2 {
+      position: absolute;
+      left: 488px;
+      top: 0;
+      background: #e2acff;
+      transform: rotate(-10deg);
+      -webkit-animation-name: float-bob-y-2;
+      animation-name: float-bob-y-2;
+      -webkit-animation-duration: 6s;
+      animation-duration: 6s;
+      -webkit-animation-iteration-count: infinite;
+      animation-iteration-count: infinite;
+      -webkit-animation-timing-function: linear;
+      animation-timing-function: linear;
+
+      @include media-query(420px) {
+        left: 8px;
+      }
+    }
+
+    .hash-tags-3 {
+      position: absolute;
+      left: 0;
+      bottom: 42px;
+      background: #ffc3a0;
+      transform: rotate(-12deg);
+      -webkit-animation-name: float-bob-y-3;
+      animation-name: float-bob-y-3;
+      -webkit-animation-duration: 6s;
+      animation-duration: 6s;
+      -webkit-animation-iteration-count: infinite;
+      animation-iteration-count: infinite;
+      -webkit-animation-timing-function: linear;
+      animation-timing-function: linear;
+    }
+
+    .hash-tags-4 {
+      position: absolute;
+      left: 480px;
+      bottom: 50px;
+      background: #6df5fc;
+      transform: rotate(4deg);
+      -webkit-animation-name: float-bob-y-4;
+      animation-name: float-bob-y-4;
+      -webkit-animation-duration: 6s;
+      animation-duration: 6s;
+      -webkit-animation-iteration-count: infinite;
+      animation-iteration-count: infinite;
+      -webkit-animation-timing-function: linear;
+      animation-timing-function: linear;
+
+      @include media-query(1399px) {
+        left: 380px;
+      }
+
+      @include media-query(820px) {
+        display: none !important;
+      }
+    }
+
+    .hash-tags-5 {
+      position: absolute;
+      right: 191px;
+      top: 28px;
+      background: #8fff58;
+      transform: rotate(13deg);
+      -webkit-animation-name: float-bob-y-5;
+      animation-name: float-bob-y-5;
+      -webkit-animation-duration: 6s;
+      animation-duration: 6s;
+      -webkit-animation-iteration-count: infinite;
+      animation-iteration-count: infinite;
+      -webkit-animation-timing-function: linear;
+      animation-timing-function: linear;
+
+      @include media-query(1399px) {
+        right: 0;
+      }
+
+      @include media-query(820px) {
+        right: 295px;
+        top: 74px;
+      }
+
+      @include media-query(440px) {
+        right: 349px;
+        top: 80px;
+      }
+      @include media-query(380px) {
+        right: 444px;
+        top: 50px;
+      }
+    }
+
+    .hash-tags-6 {
+      position: absolute;
+      right: 0;
+      bottom: 55px;
+      background: #fee079;
+      transform: rotate(-6deg);
+      -webkit-animation-name: float-bob-y-6;
+      animation-name: float-bob-y-6;
+      -webkit-animation-duration: 6s;
+      animation-duration: 6s;
+      -webkit-animation-iteration-count: infinite;
+      animation-iteration-count: infinite;
+      -webkit-animation-timing-function: linear;
+      animation-timing-function: linear;
+
+      @include media-query(1399px) {
+        right: 10%;
+      }
+
+      @include media-query(1025px) {
+        display: none !important;
+      }
+    }
+  }
+
+  @-webkit-keyframes float-bob-y-1 {
+    0% {
+      -webkit-transform: translateY(0px) translateX(0px) rotate(0deg);
+      transform: translateY(0px) translateX(0px) rotate(0deg);
+    }
+
+    50% {
+      -webkit-transform: translateY(5px) translateX(5px) rotate(5deg);
+      transform: translateY(5px) translateX(5px) rotate(5deg);
+    }
+
+    100% {
+      -webkit-transform: translateY(0px) translateX(0px) rotate(0deg);
+      transform: translateY(0px) translateX(0px) rotate(0deg);
+    }
+  }
+
+  @keyframes float-bob-y-1 {
+    0% {
+      -webkit-transform: translateY(0px) translateX(0px) rotate(0deg);
+      transform: translateY(0px) translateX(0px) rotate(0deg);
+    }
+
+    50% {
+      -webkit-transform: translateY(5px) translateX(5px) rotate(5deg);
+      transform: translateY(5px) translateX(5px) rotate(5deg);
+    }
+
+    100% {
+      -webkit-transform: translateY(0px) translateX(0px) rotate(0deg);
+      transform: translateY(0px) translateX(0px) rotate(0deg);
+    }
+  }
+
+  @keyframes float-bob-y-2 {
+    0% {
+      transform: translateY(0) translateX(0) rotate(0deg);
+    }
+
+    50% {
+      transform: translateY(10px) translateX(-10px) rotate(15deg);
+    }
+
+    100% {
+      transform: translateY(0) translateX(0) rotate(0deg);
+    }
+  }
+
+  @keyframes float-bob-y-3 {
+    0% {
+      transform: translateY(0) translateX(0) rotate(0deg);
+    }
+
+    50% {
+      transform: translateY(-10px) translateX(10px) rotate(-20deg);
+    }
+
+    100% {
+      transform: translateY(0) translateX(0) rotate(0deg);
+    }
+  }
+
+  @keyframes float-bob-y-4 {
+    0% {
+      transform: translateY(0) translateX(0) rotate(0deg);
+    }
+
+    50% {
+      transform: translateY(15px) translateX(-5px) rotate(-10deg);
+    }
+
+    100% {
+      transform: translateY(0) translateX(0) rotate(0deg);
+    }
+  }
+
+  @keyframes float-bob-y-5 {
+    0% {
+      transform: translateY(0) translateX(0) rotate(0deg);
+    }
+
+    50% {
+      transform: translateY(-15px) translateX(5px) rotate(-14deg);
+    }
+
+    100% {
+      transform: translateY(0) translateX(0) rotate(0deg);
+    }
+  }
+
+  @keyframes float-bob-y-6 {
+    0% {
+      transform: translateY(0) translateX(0) rotate(0deg);
+    }
+
+    50% {
+      transform: translateY(8px) translateX(-8px) rotate(22deg);
+    }
+
+    100% {
+      transform: translateY(0) translateX(0) rotate(0deg);
+    }
+  }
+}
+
+.brand-section {
+  .brand-slider {
+    background-color: $white;
+    padding: clamp(26px, 4.167vw, 160px) clamp(30px, 3.542vw, 160px);
+    border-radius: $br-24;
+    margin-top: clamp(-18px, -5.729vw, -160px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    .slick-track {
+      display: flex;
+      align-items: center;
+    }
+
+    .slick-slide {
+      margin: 0 36px;
+      display: flex;
+      justify-content: center;
+    }
+  }
+}

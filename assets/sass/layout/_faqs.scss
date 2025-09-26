@@ -1,0 +1,226 @@
+.maintenance {
+    .img-maintaince {
+        height: 100%;
+
+        @include media-query(1200px) {
+            height: 100%;
+        }
+    }
+
+    .block {
+        background-color: transparent;
+        color: $black;
+        padding: 22px;
+
+        @include media-query(1400px) {
+            padding: 26px;
+        }
+
+        @include media-query(1200px) {
+            padding: 12px;
+        }
+
+        @include media-query(992px) {
+            padding: 4px;
+        }
+
+        @include media-query(768px) {
+            padding: 24px;
+        }
+
+        @include media-query(576px) {
+            padding: 14px;
+        }
+
+
+        .faq-block-1 {
+            background-color: $accent-3;
+            padding: clamp(18px, 1.25vw, 48px);
+            color: $black;
+            border-radius: $br-8;
+            position: relative;
+
+            .active {
+                color: $accent-1;
+            }
+
+            .accordion-button {
+                color: $black;
+                position: unset;
+                margin: 0;
+                padding: 0;
+                font-weight: 500;
+                font-size: 21px;
+                line-height: 130%;
+
+                @media (max-width: 992px) {
+                    font-size: 20px;
+                }
+
+                @media (max-width: 767px) {
+                    font-size: 19px;
+                }
+
+                @media (max-width: 575px) {
+                    font-size: 18px;
+                }
+
+                @include media-query(490px) {
+                    padding-right: 40px;
+                }
+
+                &.collapsed {
+                    border-radius: 0px;
+                    padding: 0;
+                    background: none;
+                    margin: 0;
+
+                    @include media-query(490px) {
+                        padding-right: 40px;
+                    }
+
+
+                    &::after {
+                        background-image: none !important;
+                        color: $white;
+                        content: "\f067";
+                        font-family: $font-awesome;
+                        color: $black;
+                    }
+                }
+
+                &:not(.collapsed) {
+                    color: $accent-1;
+                    background: transparent;
+                    border: none;
+                    box-shadow: none;
+                }
+
+                &:focus {
+                    border: none;
+                    box-shadow: none;
+                }
+
+                &::after {
+                    content: "\f068";
+                    color: $black;
+                    font-family: $font-awesome;
+                    background-image: none !important;
+                    position: absolute;
+                    right: 16px;
+                    font-weight: 300;
+                    font-size: 24px;
+                    cursor: pointer;
+
+                }
+            }
+
+            .accordion-collapse {
+                p {
+                    margin-top: clamp(21px, 1.25vw, 48px);
+
+                    @include media-query(991px) {
+                        margin-top: 2.117vw;
+                    }
+
+                    @include media-query(767px) {
+                        margin-top: 1.613vw;
+                    }
+                }
+            }
+        }
+
+        .faq-block {
+            background-color: $accent-3;
+            padding: clamp(18px, 1.25vw, 48px);
+            color: $black;
+            border-radius: $br-8;
+            position: relative;
+
+            .accordion-button {
+                position: unset;
+                margin: 0;
+                padding: 0;
+                font-weight: 500;
+                font-size: 21px;
+                line-height: 130%;
+
+                @media (max-width: 992px) {
+                    font-size: 20px;
+                }
+
+                @media (max-width: 767px) {
+                    font-size: 19px;
+                }
+
+                @media (max-width: 575px) {
+                    font-size: 18px;
+                }
+
+                @include media-query(490px) {
+                    padding-right: 40px;
+                }
+
+                &.collapsed {
+                    border-radius: 0px;
+                    padding: 0;
+                    background: none;
+                    margin: 0;
+
+                    @include media-query(490px) {
+                        padding-right: 40px;
+                    }
+
+
+                    &::after {
+                        background-image: none !important;
+                        color: $white;
+                        content: "\f067";
+                        font-family: $font-awesome;
+                        color: $black;
+
+                    }
+                }
+
+                &:not(.collapsed) {
+                    color: $accent-1;
+                    background: transparent;
+                    border: none;
+                    box-shadow: none;
+                }
+
+                &:focus {
+                    border: none;
+                    box-shadow: none;
+                }
+
+                &::after {
+                    content: "\f068";
+                    font-family: $font-awesome;
+                    background-image: none !important;
+                    position: absolute;
+                    right: 16px;
+                    font-weight: 300;
+                    font-size: 24px;
+                    cursor: pointer;
+
+                }
+            }
+
+            .accordion-collapse {
+                p {
+                    margin-top: clamp(21px, 1.25vw, 48px);
+
+                    @include media-query(991px) {
+                        margin-top: 2.117vw;
+                    }
+
+                    @include media-query(767px) {
+                        margin-top: 1.613vw;
+                    }
+                }
+            }
+        }
+
+    }
+}

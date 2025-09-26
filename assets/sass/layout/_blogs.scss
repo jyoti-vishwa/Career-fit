@@ -1,0 +1,15 @@
+.blog-sec {
+    .service-block-1 {
+        background-position: 50% 0% !important;
+
+        &:hover {
+            background-position: 50% 20% !important;
+        }
+    }
+}
+
+.blog-list-block {
+    display: flex;
+    align-items: center;
+    gap: $gap-24;
+}

@@ -1,0 +1,135 @@
+.blog-sec {
+
+    .blog-1 {
+        transition: $transition;
+
+        .blog-img {
+            overflow: hidden;
+            border-top-left-radius: $br-8;
+            border-top-right-radius: $br-8;
+
+            img {
+                transition: $transition;
+                border-top-left-radius: $br-8;
+                border-top-right-radius: $br-8;
+            }
+        }
+
+        .blog-content-area {
+            padding: clamp(18px, 1.25vw, 48px);
+            border-bottom-left-radius: $br-8;
+            border-bottom-right-radius: $br-8;
+        }
+
+        .date-text {
+            font-size: clamp(14px, 0.938vw, 36px);
+            font-weight: 500;
+            letter-spacing: -0.72px;
+        }
+
+        .blog-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            transition: all 0.3s ease;
+            text-decoration: none;
+
+            p {
+                font-weight: 600;
+                color: #0C0C0D;
+                transition: color 0.3s ease;
+            }
+
+            svg {
+                transition: transform 0.3s ease;
+
+                path {
+                    stroke: #0C0C0D;
+                    transition: stroke 0.3s ease;
+                }
+            }
+
+            &:hover {
+                text-decoration: underline;
+            }
+        }
+
+
+
+        &:hover {
+            box-shadow: 0px 27px 27px 0px rgba(0, 0, 0, 0.09);
+
+            .link-hover {
+                color: $accent-1;
+            }
+
+            svg {
+                transform: translateX(5px);
+
+                path {
+                    stroke: $accent-1;
+                }
+            }
+
+            img {
+
+                transform: scale(1.1);
+                transition: $transition;
+            }
+
+
+            .hover-content {
+                color: $accent-1;
+            }
+        }
+    }
+}
+
+.our-client-sec {
+    .our-client-block-1 {
+        overflow: hidden;
+        border-radius: $br-8;
+        transition: $transition;
+        box-shadow: 0px 32px 32px rgba(0, 0, 0, 0.09), 0px 8px 18px rgba(0, 0, 0, 0.10);
+
+
+        .img-block {
+            width: 100%;
+            overflow: hidden;
+
+            img {
+                width: 100%;
+                transition: $transition;
+                border-top-left-radius: $br-8;
+                border-top-right-radius: $br-8;
+            }
+        }
+
+        .visit-link {
+            text-decoration: underline;
+            color: $accent-1;
+        }
+
+        .content-area {
+            border-bottom-left-radius: $br-8;
+            border-bottom-right-radius: $br-8;
+            padding: clamp(18px, 1.25vw, 48px) clamp(12px, 0.833vw, 32px);
+            background-color: $white;
+            box-shadow: 0px 32px 32px rgba(0, 0, 0, 0.09), 0px 8px 18px rgba(0, 0, 0, 0.10);
+        }
+
+        &:hover {
+            .visit-link {
+                transform: scale(1.05);
+                text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+            }
+
+            .img-block {
+                img {
+                    transform: scale(1.1);
+                    transition: $transition;
+                }
+            }
+        }
+    }
+}

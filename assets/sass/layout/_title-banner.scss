@@ -1,0 +1,103 @@
+.title-banner {
+    background: url('../media/about/about-bg.png') no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.job-banner-sec {
+    .banner-title-bg {
+        background: url('../media/backgrounds/title-bg.png') no-repeat;
+        background-position: center;
+        background-size: cover;
+        width: 100%;
+        height: clamp(200px, 22.813vw, 452px);
+        border-radius: $br-20;
+        overflow: hidden;
+
+        @include media-query(766px) {
+            background-position: right;
+        }
+
+        .banner-title-wrapper {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 6.563vw 0;
+
+            .banner-title {
+                font-size: clamp(32px, 3.33vw, 128px);
+                font-weight: 600;
+            }
+        }
+
+        .circle-vectors {
+            position: relative;
+
+            .circle {
+                position: absolute;
+                width: clamp(200px, 15.833vw, 452px);
+                height: clamp(200px, 15.833vw, 452px);
+                flex-shrink: 0;
+                opacity: 0.3;
+                border-radius: 50%;
+                animation: float 3s ease-in-out infinite;
+
+                &.vector-1 {
+                    left: -39px;
+                    top: -172px;
+                    background: #8FFF58;
+                    animation-delay: 1s;
+                }
+
+                &.vector-2 {
+                    top: -90px;
+                    left: -173px;
+                    background: #6DF5FC;
+                    animation-delay: 1s;
+
+                }
+
+                &.vector-3 {
+                    right: -60px;
+                    top: 327px;
+                    background: #8FFF58;
+                    animation-delay: 1s;
+                }
+
+                &.vector-4 {
+                    top: 240px;
+                    right: -180px;
+                    background: #8FFF58;
+                    animation-delay: 1s;
+
+                }
+            }
+        }
+    }
+
+    @keyframes float {
+        0% {
+            transform: translateY(0);
+        }
+
+        50% {
+            transform: translateY(-15px);
+        }
+
+        100% {
+            transform: translateY(0);
+        }
+    }
+}
+
+.email-spam {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    @include media-query(766px) {
+        flex-wrap: wrap;
+        row-gap: 12px;
+    }
+}

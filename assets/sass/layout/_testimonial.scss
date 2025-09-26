@@ -1,0 +1,238 @@
+.testimonial-sec {
+    .testimonial-img {
+        width: 100%;
+
+        img {
+            width: 100%;
+            border-radius: 0 96px;
+        }
+    }
+
+    .testimonial-wrapper {
+        position: relative;
+
+        .label-box {
+            padding: 4px clamp(12px, 0.833vw, 32px);
+            border-radius: $br-48;
+            background-color: #FEE079;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .vertors-block {
+            .vertors-block-1 {
+                display: flex;
+                align-items: center;
+                gap: $gap-4;
+                position: absolute;
+                top: 0;
+                right: 0;
+                animation: float1 3s ease-in-out infinite;
+            }
+
+            .vertors-block-2 {
+                display: flex;
+                align-items: center;
+                gap: $gap-4;
+                position: absolute;
+                bottom: -25%;
+                right: 0;
+                animation: float2 3s ease-in-out infinite;
+            }
+        }
+
+        .testimonials-slider {
+            .slick-dots {
+                margin-left: clamp(9px, 0.521vw, 20px);
+                position: unset;
+                display: flex;
+                justify-content: start;
+                align-items: center;
+                margin-top: $gap-32;
+        
+                li {
+                    width: 16px;
+                    height: 16px;
+                    border-radius: 50%;
+                    display: grid;
+                    align-items: center;
+                    justify-content: center;
+                    background: $accent-1;
+                    transition: $transition;
+        
+                    @include media-query(490px) {
+                        width: 14px;
+                        height: 14px;
+                    }
+        
+                    &.slick-active {
+                        width: 44px;
+                        height: 16px;
+                        border-radius: $br-24;
+                        background-color: $accent-1;
+        
+                    }
+        
+                    button {
+        
+                        /* 18px */
+                        &:before {
+                            color: transparent;
+                        }
+                    }
+                }
+            }
+
+            .testimonial-block-1 {
+
+                .quote-icon {
+                    width: clamp(48px, 5vw, 160px);
+                    height: clamp(48px, 5vw, 160px);
+                    background-color: $white;
+                    border-radius: 50%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    @include media-query(490px) {
+                        img{
+                            width: 24px;
+                        }
+                    }
+                }
+
+
+
+
+            }
+        }
+    }
+
+    @keyframes float1 {
+
+        0%,
+        100% {
+            transform: translateY(20px);
+        }
+
+        50% {
+            transform: translateY(-30px);
+        }
+    }
+
+    @keyframes float2 {
+
+        0%,
+        100% {
+            transform: translateY(-30px);
+        }
+
+        50% {
+            transform: translateY(55px);
+        }
+    }
+}
+
+
+
+.brand-slider2 {
+    display: flex;
+    align-items: center;
+}
+
+.brand-slide2 {
+    margin: 0 12px;
+}
+
+.slider-stars {
+    margin: 0 80px;
+}
+
+
+
+
+.latest-stories-sec {
+    .testimonial-block-1 {
+        position: relative;
+        padding: clamp(24px, 1.875vw, 64px);
+        border-radius: $br-24;
+        background-color: $white;
+        overflow: hidden;
+
+        .circle-vector {
+            position: absolute;
+            right: -73px;
+            bottom: -101px;
+            width: 185px;
+            height: 185px;
+            border-radius: 50%;
+            background-color: #8FFF58;
+            opacity: 0.4;
+            animation: rotatePulseColor 4s infinite ease-in-out;
+
+            @keyframes rotatePulseColor {
+                0% {
+                    transform: rotate(0deg) scale(1);
+                    background-color: #8FFF58;
+                    opacity: 0.4;
+                }
+
+                25% {
+                    transform: rotate(180deg) scale(1.05);
+                    background-color: #6DF5FC;
+                    opacity: 0.5;
+                }
+
+                50% {
+                    transform: rotate(180deg) scale(1.1);
+                    background-color: #FEE079;
+                    opacity: 0.6;
+                }
+
+                100% {
+                    transform: rotate(360deg) scale(1);
+                    background-color: #8FFF58;
+                    opacity: 0.4;
+                }
+            }
+        }
+
+
+        .circle-vector-2 {
+            background-color: #6DF5FC;
+            animation: rotatePulseColor-1 4s infinite ease-in-out;
+
+        }
+
+        @keyframes rotatePulseColor-1 {
+            0% {
+                transform: rotate(0deg) scale(1);
+                background-color: #6DF5FC;
+                opacity: 0.4;
+            }
+
+            25% {
+                transform: rotate(180deg) scale(1.05);
+                background-color: #FEE079;
+                opacity: 0.5;
+            }
+
+            50% {
+                transform: rotate(180deg) scale(1.1);
+                background-color: #FFC3A0;
+                opacity: 0.6;
+            }
+
+            100% {
+                transform: rotate(360deg) scale(1);
+                background-color: #6DF5FC;
+                opacity: 0.4;
+            }
+        }
+
+
+        .circle-vector-3 {
+            background-color: #FFC3A0;
+        }
+    }
+}

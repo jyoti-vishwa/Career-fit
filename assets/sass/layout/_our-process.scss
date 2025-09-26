@@ -1,0 +1,90 @@
+.our-process-sec {
+    .label-box {
+        padding: 4px clamp(12px, 0.833vw, 32px);
+        border-radius: $br-48;
+        background-color: #6df5fc;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .services-tabs {
+        ul {
+            li {
+                display: flex;
+                align-items: center;
+
+                .nav-link {
+                    padding: 20px;
+                    color: $black !important;
+                    font-weight: 500;
+
+                    svg {
+                        path {
+                            fill: $black;
+                        }
+                    }
+
+                    &.active {
+                        font-weight: 500;
+                        display: flex;
+                        align-items: center;
+                        padding: 20px;
+                        border-radius: 50px;
+                        background: $accent-1;
+                        color: $white !important;
+
+                        svg {
+                            path {
+                                fill: $white;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        ul {
+            padding: 4px;
+            background: $white;
+            border-radius: $br-32;
+
+            button {
+                padding: 0 clamp(4px, 0.917vw, 16px);
+                height: clamp(36px, 2.5vw, 58px);
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                gap: 16px;
+                border-radius: $br-32;
+                background: none;
+                color: $black;
+            }
+        }
+    }
+
+    .tab-content {
+        .tabs-card {
+            padding: clamp(24px, 1.875vw, 64px);
+            border-radius: $br-24;
+            background: $white;
+            display: flex;
+            align-items: start;
+            gap: $gap-24;
+
+            @include media-query(1600px) {
+                flex-direction: column;
+            }
+
+            .number-icon {
+                display: flex;
+                width: clamp(48px, 3.75vw, 128px);
+                height: clamp(48px, 3.75vw, 128px);
+                justify-content: center;
+                align-items: center;
+                border-radius: 50%;
+                background-color: $accent-1;
+            }
+        }
+    }
+}

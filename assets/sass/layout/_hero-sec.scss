@@ -1,0 +1,17 @@
+.hero-sec {
+    background: url('../media/hero/hero-bg-2.jpg') no-repeat;
+    background-size: cover;
+    padding: clamp(98px, 10.755vw, 228px) 0 clamp(80px, 5.339vw, 228px) 0;
+
+    .hero-title {
+        text-align: center;
+    }
+}
+
+.hero-sec-2 {
+    background: url('../media/hero/hero-bg-3.jpg') no-repeat;
+}
+
+.hero-sec-3 {
+    background: url('../media/hero/hero-bg-4.jpg') no-repeat;
+}

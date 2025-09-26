@@ -1,0 +1,138 @@
+.contact-sec {
+    .contact-us-wrapper {
+        position: relative;
+        padding: clamp(40px, 2.5vw, 54px);
+        background-color: $white;
+        border-radius: $br-32;
+        overflow: hidden;
+      
+
+        .circle-vector-1 {
+            position: absolute;
+            bottom: -192px;
+            right: -146px;
+            width: 355px;
+            height: 355px;
+            border-radius: 50%;
+            opacity: 0.3;
+            background: #E2ACFF;
+        }
+
+        .circle-vector-2 {
+            position: absolute;
+            bottom: -249px;
+            right: -27px;
+            width: 355px;
+            height: 355px;
+            flex-shrink: 0;
+            border-radius: 50%;
+            opacity: 0.3;
+            background: #8AA2FC;
+        }
+
+        .cus-checkBox {
+            margin-bottom: clamp(40px, 7.604vw, 254px);
+        }
+    }
+
+    .content-block {
+        position: relative;
+        padding: clamp(40px, 2.5vw, 54px);
+        background-color: $white;
+        border-radius: $br-32;
+        overflow: hidden;
+
+        .logo-circle {
+            width: clamp(48px, 3.75vw, 128px);
+            height: clamp(48px, 3.75vw, 128px);
+            padding: $gap-20;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 50%;
+            background-color: $accent-1;
+
+            svg {
+                width: clamp(24px, 1.667vw, 64px);
+                height: clamp(24px, 1.667vw, 64px);
+            }
+        }
+
+        
+        .circle-vector-1 {
+            position: absolute;
+            top: -199px;
+            right: -194px;
+            width: 355px;
+            height: 355px;
+            border-radius: 50%;
+            opacity: 0.3;
+            background: #FFC3A0;
+            animation: slideFade1 3s ease-in-out infinite;
+
+        }
+
+        .circle-vector-2 {
+            position: absolute;
+            top: -247px;
+            right: -56px;
+            width: 18.49vw;
+            height: 18.49vw;
+            flex-shrink: 0;
+            border-radius: 50%;
+            opacity: 0.3;
+            background: #FEE079;
+            animation: slideFade 3s ease-in-out infinite;
+        }
+    }
+
+    .circle-vector-1, .circle-vector-2 {
+        animation: pulseRotate 3s ease-in-out infinite;
+    }
+    
+    @keyframes pulseRotate {
+        0%, 100% {
+            transform: scale(1) rotate(0deg);
+            opacity: 0.3;
+        }
+        50% {
+            transform: scale(1.1) rotate(15deg);
+            opacity: 0.5;
+        }
+    }
+    
+    @keyframes pulseRotate {
+        0%, 100% {
+            transform: scale(1) rotate(0deg);
+            opacity: 0.3;
+        }
+        50% {
+            transform: scale(1.1) rotate(30deg);
+            opacity: 0.5;
+        }
+    }
+    
+    @keyframes slideFade {
+        0%, 100% {
+            transform: translateX(0) translateY(0);
+            opacity: 0.3;
+        }
+        50% {
+            transform: translateX(20px) translateY(20px);
+            opacity: 0.6;
+        }
+    }
+    
+    @keyframes slideFade1 {
+        0%, 100% {
+            transform: translateX(0) translateY(0);
+            opacity: 0.3;
+        }
+        50% {
+            transform: translateX(-20px) translateY(-20px);
+            opacity: 0.6;
+        }
+    }
+    
+    
+}
